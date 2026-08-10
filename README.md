@@ -3,7 +3,7 @@
 A lightweight React timeline editor with parent tracks, collapsible sub-tracks, smooth playback, clip editing, and optional JSON persistence. It has no runtime dependency beyond React and does not use a timeline UI library.
 
 ## Screenshot
-![screen1.png](./screen1.png)
+![screen1.png](./images/screen1.png)
 
 ## Features
 
