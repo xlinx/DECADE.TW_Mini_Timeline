@@ -1,0 +1,62 @@
+{
+  "name": "mini-timeline",
+  "version": "0.1.7",
+  "description": "A lightweight, dependency-free React timeline editor with tracks, sub-tracks, playback, trimming, and JSON persistence.",
+  "type": "module",
+  "main": "./dist/mini-timeline.cjs",
+  "module": "./dist/mini-timeline.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./dist/mini-timeline.js",
+      "require": "./dist/mini-timeline.cjs"
+    },
+    "./style.css": "./dist/mini-timeline.css"
+  },
+  "files": [
+    "dist",
+    "images",
+    "screen1.png",
+    "README.md",
+    "LICENSE",
+    "index.d.ts"
+  ],
+  "sideEffects": [
+    "**/*.css",
+    "**/*.png"
+
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src vite.config.js eslint.config.js",
+    "pack-check": "npm pack --dry-run",
+    "prepublishOnly": "npm run lint && npm run build"
+  },
+  "keywords": [
+    "react",
+    "timeline",
+    "timeline-editor",
+    "video-editor",
+    "audio-editor",
+    "cue",
+    "sequencer"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^10.0.0",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite": "^8.0.0"
+  }
+}
